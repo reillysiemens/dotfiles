@@ -1,0 +1,22 @@
+[bootstrap.files."/etc/yum.repos.d/vscode.repo"]
+phase = "pre-packages"
+content = """
+[code]
+name=Visual Studio Code
+baseurl=https://packages.microsoft.com/yumrepos/vscode
+enabled=1
+autorefresh=1
+type=rpm-md
+gpgcheck=1
+gpgkey=https://packages.microsoft.com/keys/microsoft.asc
+"""
+
+[bootstrap.packages]
+"dnf:gnome-tweaks" = "latest"
+"dnf:gimp" = "latest"
+"dnf:code" = "latest"
+
+"dnf:wl-clipboard" = "latest"
+"dnf:xclip" = "latest"
+
+"dnf:tk-devel" = "latest"
