@@ -1,6 +1,3 @@
-[settings]
-dotfiles.default_mode = "copy"
-
 [bootstrap.packages]
 "dnf:@c-development" = "latest"
 "dnf:@development-libs" = "latest"
