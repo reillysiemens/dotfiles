@@ -1,0 +1,37 @@
+[bootstrap.files."/etc/dnf/repos.override.d/50-rpmfusion-free.repo"]
+phase = "pre-packages"
+content = """
+# Decode HEIC with Fedora's libheif-ffmpeg. RPM Fusion's libheif-freeworld
+# requires the exact libheif version, so it stalls upgrades whenever it lags.
+[rpmfusion-free*]
+excludepkgs=libheif-freeworld
+"""
+
+[bootstrap.hooks.pre-packages]
+description = "Enable RPM Fusion Free and swap in ffmpeg and libheif-ffmpeg"
+run = """
+if ! rpm -q --quiet rpmfusion-free-release; then
+  sudo dnf install "https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm"
+fi
+if ! rpm -q --quiet ffmpeg; then
+  sudo dnf swap ffmpeg-free ffmpeg --allowerasing
+fi
+if rpm -q --quiet libheif-freeworld; then
+  sudo dnf swap libheif-freeworld libheif-ffmpeg
+fi
+"""
+
+[bootstrap.packages]
+"dnf:@multimedia" = "latest"
+
+"dnf:ffmpeg" = "latest"
+"dnf:gstreamer1-plugin-libav" = "latest"
+"dnf:gstreamer1-plugins-bad-freeworld" = "latest"
+"dnf:gstreamer1-plugins-ugly" = "latest"
+"dnf:libheif-ffmpeg" = "latest"
+
+"dnf:libao-devel" = "latest"
+"dnf:json-c-devel" = "latest"
+"dnf:libcurl-devel" = "latest"
+"dnf:libgcrypt-devel" = "latest"
+"dnf:ffmpeg-devel" = "latest"
