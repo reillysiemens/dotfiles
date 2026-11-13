@@ -1,0 +1,58 @@
+[tools]
+fzf = "latest"
+node = "26"
+python = "3.15"
+rust = "stable"
+cargo-binstall = "latest"
+
+"cargo:basic-http-server" = "latest"
+"cargo:bandwhich" = "latest"
+"cargo:bat" = "latest"
+"cargo:battop" = "latest"
+"cargo:bingrep" = "latest"
+"cargo:bluetui" = "latest"
+"cargo:bottom" = "latest"
+"cargo:cargo-edit" = "latest"
+"cargo:cargo-expand" = "latest"
+"cargo:cargo-nextest" = "latest"
+"cargo:code-minimap" = "latest"
+"cargo:comrak" = "latest"
+"cargo:dns-doge" = "latest"
+"cargo:dua-cli" = "latest"
+"cargo:eza" = "latest"
+"cargo:fd-find" = "latest"
+"cargo:gfold" = "latest"
+"cargo:git-cliff" = "latest"
+"cargo:git-delta" = "latest"
+"cargo:gping" = "latest"
+"cargo:hexyl" = "latest"
+"cargo:htmlq" = "latest"
+"cargo:hyperfine" = "latest"
+"cargo:jj-cli" = "latest"
+"cargo:jwt-cli" = "latest"
+"cargo:kmon" = "latest"
+"cargo:lemmeknow" = "latest"
+"cargo:lychee" = "latest"
+"cargo:mdcat" = "latest"
+"cargo:nu" = "latest"
+"cargo:pastel" = "latest"
+"cargo:pipe-rename" = "latest"
+"cargo:procs" = "latest"
+"cargo:ripgrep" = "latest"
+"cargo:rustscan" = "latest"
+"cargo:silicon" = "latest"
+"cargo:sd" = "latest"
+"cargo:sqlx-cli" = "latest"
+"cargo:viu" = "latest"
+"cargo:websocat" = "latest"
+"cargo:xh" = "latest"
+
+[settings]
+idiomatic_version_file_enable_tools = ["rust"]
+
+[settings.python]
+compile = true
+
+[settings.cargo]
+binstall = true
+binstall_only = false
