@@ -1,25 +1,11 @@
 [bootstrap.files."/etc/dnf/repos.override.d/50-rpmfusion-free.repo"]
 phase = "pre-packages"
-content = """
-# Decode HEIC with Fedora's libheif-ffmpeg. RPM Fusion's libheif-freeworld
-# requires the exact libheif version, so it stalls upgrades whenever it lags.
-[rpmfusion-free*]
-excludepkgs=libheif-freeworld
-"""
+source = "./files/etc/dnf/repos.override.d/50-rpmfusion-free.repo"
 
 [bootstrap.hooks.pre-packages]
 description = "Enable RPM Fusion Free and swap in ffmpeg and libheif-ffmpeg"
-run = """
-if ! rpm -q --quiet rpmfusion-free-release; then
-  sudo dnf install "https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm"
-fi
-if ! rpm -q --quiet ffmpeg; then
-  sudo dnf swap ffmpeg-free ffmpeg --allowerasing
-fi
-if rpm -q --quiet libheif-freeworld; then
-  sudo dnf swap libheif-freeworld libheif-ffmpeg
-fi
-"""
+# config_root is the project root, not this file's directory.
+run = '"{{ config_root }}/mise/hooks/multimedia.sh"'
 
 [bootstrap.packages]
 "dnf:@multimedia" = "latest"

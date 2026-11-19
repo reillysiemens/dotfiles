@@ -1,0 +1,4 @@
+# Decode HEIC with Fedora's libheif-ffmpeg. RPM Fusion's libheif-freeworld
+# requires the exact libheif version, so it stalls upgrades whenever it lags.
+[rpmfusion-free*]
+excludepkgs=libheif-freeworld
