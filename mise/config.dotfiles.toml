@@ -1,0 +1,16 @@
+# Earlier releases replace changed files without asking when no terminal is attached.
+min_version = "2026.11.7"
+
+[dotfiles."~"]
+# Relative to this file's directory, so this is the repository root.
+source = ".."
+# Copy only files Git tracks.
+manifest = "git"
+# Skip top-level paths without a leading dot (README.md, LICENSE, mise/) and the
+# repository's own .gitignore.
+exclude = ["/[!.]*", "/.gitignore"]
+
+[dotfiles."~/.ssh"]
+permissions = "0700"
+# Wait for the copy above to create ~/.ssh on a fresh machine.
+depends = ["~"]
