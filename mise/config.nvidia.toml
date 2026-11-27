@@ -1,5 +1,5 @@
-# `mise bootstrap packages apply` skips hooks, including the Secure Boot check
-# in hooks/nvidia.sh.
+# `mise bootstrap packages apply` skips hooks: the Secure Boot check in
+# hooks/nvidia.sh and the kmod warning in hooks/nvidia-kmod-check.sh.
 [bootstrap.hooks.pre-packages]
 description = "Check the akmods key under Secure Boot, then enable RPM Fusion Free and Nonfree"
 # config_root is the project root, not this file's directory.
@@ -20,3 +20,7 @@ run = '"{{ config_root }}/mise/hooks/nvidia.sh"'
 "dnf:pciutils" = "latest"
 "dnf:grubby" = "latest"
 "dnf:dracut" = "latest"
+
+[bootstrap.hooks.post-packages]
+description = "Warn if the NVIDIA kmod isn't built for the newest kernel yet"
+run = '"{{ config_root }}/mise/hooks/nvidia-kmod-check.sh"'
