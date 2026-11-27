@@ -1,6 +1,11 @@
 # Earlier releases replace changed files without asking when no terminal is attached.
 min_version = "2026.11.7"
 
+[bootstrap.repos]
+# .zshrc loads Oh My Zsh from here. No ref: mise clones it once and Oh My Zsh
+# updates itself.
+"~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git" }
+
 [dotfiles."~"]
 # Relative to this file's directory, so this is the repository root.
 source = ".."
