@@ -5,6 +5,8 @@ min_version = "2026.11.7"
 # .zshrc loads Oh My Zsh from here. No ref: mise clones it once and Oh My Zsh
 # updates itself.
 "~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git" }
+# .vimrc loads Vundle from here, and :PluginUpdate updates it.
+"~/.vim/bundle/Vundle.vim" = { url = "https://github.com/VundleVim/Vundle.vim.git" }
 
 [dotfiles."~"]
 # Relative to this file's directory, so this is the repository root.
@@ -19,3 +21,9 @@ exclude = ["/[!.]*", "/.gitignore"]
 permissions = "0700"
 # Wait for the copy above to create ~/.ssh on a fresh machine.
 depends = ["~"]
+
+[bootstrap.hooks.post-dotfiles]
+description = "Install the Vim plugins that ~/.vimrc lists"
+# mise dot apply runs this too. config_root is the project root, not this
+# file's directory.
+run = '"{{ config_root }}/mise/hooks/vim-plugins.sh"'
