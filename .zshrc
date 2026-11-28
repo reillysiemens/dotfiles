@@ -52,6 +52,9 @@ source $HOME/.secrets
 # }}}
 # Language-Specific Configuration {{{
 
+# activate mise
+eval "$(mise activate zsh)"
+
 # make Go go
 export GOROOT="$HOME/.local/go"
 export GOPATH="$HOME/Projects/go"
