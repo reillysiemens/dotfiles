@@ -2,10 +2,17 @@
 phase = "pre-packages"
 source = "./files/etc/yum.repos.d/vscode.repo"
 
+# Matches what the 1password package rewrites on every install and upgrade.
+[bootstrap.files."/etc/yum.repos.d/1password.repo"]
+phase = "pre-packages"
+source = "./files/etc/yum.repos.d/1password.repo"
+
 [bootstrap.packages]
 "dnf:gnome-tweaks" = "latest"
 "dnf:gimp" = "latest"
 "dnf:code" = "latest"
+"dnf:1password" = "latest"
+"dnf:1password-cli" = "latest"
 
 "dnf:wl-clipboard" = "latest"
 "dnf:xclip" = "latest"
