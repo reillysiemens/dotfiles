@@ -6,15 +6,18 @@
   "editor.formatOnSave": true,
   "editor.inlayHints.enabled": "offUnlessPressed",
   "editor.rulers": [80, 120],
+  "evenBetterToml.schema.associations": {
+    ".*/Cargo\\.toml": "https://raw.githubusercontent.com/rust-lang/cargo/refs/heads/master/crates/cargo-util-schemas/manifest.schema.json",
+  },
   "extensions.experimental.affinity": {
-    "vscodevim.vim": 1
+    "vscodevim.vim": 1,
   },
   "dotnetAcquisitionExtension.enableTelemetry": false,
   "[javascript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "[json]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "keyboard.dispatch": "keyCode",
   "rust-analyzer.check.command": "clippy",
@@ -24,20 +27,20 @@
   "vim.normalModeKeyBindings": [
     {
       "before": ["<leader>", "e"],
-      "commands": ["workbench.view.explorer"]
+      "commands": ["workbench.view.explorer"],
     },
     {
       "before": ["<leader>", "p"],
-      "commands": ["workbench.action.quickOpen"]
+      "commands": ["workbench.action.quickOpen"],
     },
     {
       "before": ["<leader>", "t"],
-      "commands": ["workbench.action.terminal.new"]
+      "commands": ["workbench.action.terminal.new"],
     },
     {
       "before": ["<leader>", "z"],
-      "commands": ["workbench.action.toggleZenMode"]
-    }
+      "commands": ["workbench.action.toggleZenMode"],
+    },
   ],
   "window.commandCenter": false,
   "window.titleBarStyle": "custom",
@@ -58,12 +61,13 @@
     // https://github.com/jdinhify/vscode-theme-gruvbox/issues/139
     "[Gruvbox Dark Hard]": {
       "activityBar.border": "default",
-      "scrollbar.shadow": "#00000060"
-    }
+      "scrollbar.shadow": "#00000060",
+    },
   },
   "workbench.editor.customLabels.patterns": {
-    "**/mod.rs": "${dirname}/mod.rs"
+    "**/mod.rs": "${dirname}/mod.rs",
   },
+  "workbench.experimental.modernUI": true,
   "window.customTitleBarVisibility": "windowed",
   "workbench.startupEditor": "none",
   "zenMode.centerLayout": false,
@@ -71,6 +75,10 @@
   "workbench.colorTheme": "Gruvbox Dark Hard",
   "window.menuBarVisibility": "compact",
   "workbench.layoutControl.enabled": false,
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
   "github.copilot.nextEditSuggestions.enabled": true,
-  "chat.viewSessions.orientation": "stacked"
+  "chat.viewSessions.orientation": "stacked",
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
 }
