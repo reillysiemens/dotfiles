@@ -1,3 +1,7 @@
+[bootstrap.hooks.pre-packages]
+description = "Remove PackageKit-command-not-found"
+run = "if rpm -q --quiet PackageKit-command-not-found; then sudo dnf remove PackageKit-command-not-found; fi"
+
 [bootstrap.packages]
 "dnf:@c-development" = "latest"
 "dnf:@development-libs" = "latest"
