@@ -19,6 +19,10 @@ source = "./files/etc/yum.repos.d/1password.repo"
 
 "dnf:tk-devel" = "latest"
 
+[bootstrap.hooks.post-packages]
+description = "Install VS Code extensions"
+run = '"{{ config_root }}/mise/hooks/vscode-extensions.sh"'
+
 [bootstrap.hooks.post-user]
 description = "Apply GNOME and Ptyxis settings"
 run = '"{{ config_root }}/mise/hooks/gnome-settings.sh"'
