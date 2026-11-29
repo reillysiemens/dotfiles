@@ -15,3 +15,14 @@ source = "./files/etc/yum.repos.d/vscode.repo"
 [bootstrap.hooks.post-user]
 description = "Apply GNOME and Ptyxis settings"
 run = '"{{ config_root }}/mise/hooks/gnome-settings.sh"'
+
+[tools."github:githubnext/monaspace"]
+version = "latest"
+asset_pattern = "monaspace-static-v*.zip"
+postinstall = 'mkdir -p ~/.local/share/fonts && ln -sfn "$MISE_TOOL_INSTALL_PATH" ~/.local/share/fonts/monaspace && fc-cache'
+
+# Icons for .config/tmux/scripts/status-right
+[tools."github:ryanoasis/nerd-fonts"]
+version = "latest"
+asset_pattern = "NerdFontsSymbolsOnly.tar.xz"
+postinstall = 'mkdir -p ~/.local/share/fonts && ln -sfn "$MISE_TOOL_INSTALL_PATH" ~/.local/share/fonts/symbols-nerd-font && fc-cache'
