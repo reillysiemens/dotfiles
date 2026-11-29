@@ -11,3 +11,7 @@ source = "./files/etc/yum.repos.d/vscode.repo"
 "dnf:xclip" = "latest"
 
 "dnf:tk-devel" = "latest"
+
+[bootstrap.hooks.post-user]
+description = "Apply GNOME and Ptyxis settings"
+run = '"{{ config_root }}/mise/hooks/gnome-settings.sh"'
