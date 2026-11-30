@@ -46,9 +46,6 @@ export MANROFFOPT="-c"
 # use gruvbox as the bat theme
 export BAT_THEME='gruvbox-dark'
 
-# keep it secret, keep it safe https://j.mp/1Mrj1op
-source $HOME/.secrets
-
 # }}}
 # Language-Specific Configuration {{{
 

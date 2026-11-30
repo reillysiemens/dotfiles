@@ -13,9 +13,8 @@ min_version = "2026.11.7"
 source = ".."
 # Copy only files Git tracks.
 manifest = "git"
-# Skip top-level paths without a leading dot (README.md, LICENSE, mise/) and the
-# repository's own .gitignore.
-exclude = ["/[!.]*", "/.gitignore"]
+# Skip top-level paths without a leading dot (README.md, LICENSE, mise/).
+exclude = ["/[!.]*"]
 
 [dotfiles."~/.ssh"]
 permissions = "0700"
