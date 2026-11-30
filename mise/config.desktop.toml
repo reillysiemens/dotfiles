@@ -23,7 +23,9 @@ source = "./files/etc/yum.repos.d/1password.repo"
 description = "Install VS Code extensions"
 run = '"{{ config_root }}/mise/hooks/vscode-extensions.sh"'
 
-[bootstrap.hooks.post-user]
+# After tools, so Monaspace is installed before Ptyxis switches to it.
+# Note: --skip tools, or a failed tool install, also skips these settings.
+[bootstrap.hooks.post-tools]
 description = "Apply GNOME and Ptyxis settings"
 run = '"{{ config_root }}/mise/hooks/gnome-settings.sh"'
 
