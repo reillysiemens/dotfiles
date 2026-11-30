@@ -1,3 +1,7 @@
+[bootstrap.files."/etc/yum.repos.d/gh-cli.repo"]
+phase = "pre-packages"
+source = "./files/etc/yum.repos.d/gh-cli.repo"
+
 [bootstrap.hooks.pre-packages]
 description = "Remove PackageKit-command-not-found"
 run = "if rpm -q --quiet PackageKit-command-not-found; then sudo dnf remove PackageKit-command-not-found; fi"
@@ -8,6 +12,7 @@ run = "if rpm -q --quiet PackageKit-command-not-found; then sudo dnf remove Pack
 
 "dnf:apg" = "latest"
 "dnf:curl" = "latest"
+"dnf:gh" = "latest"
 "dnf:git" = "latest"
 "dnf:htop" = "latest"
 "dnf:jq" = "latest"
