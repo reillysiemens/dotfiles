@@ -66,22 +66,6 @@ export PYTHONSTARTUP="${HOME}/.pythonrc"
 # make poetry poetic
 export PATH="$HOME/.poetry/bin:$PATH"
 
-# use pyenv to manage Python installations
-export PYENV_ROOT="${HOME}/.pyenv"
-export PATH="${PYENV_ROOT}/bin:${PATH}"
-
-# enable pyenv shims and autocompletion
-if command -v pyenv 1>/dev/null 2>&1
-then
-    eval "$(pyenv init --path)"
-    eval "$(pyenv init -)"
-fi
-
-# make virtualenvwrapper work
-export VIRTUALENVWRAPPER_PYTHON="$(pyenv which python3)"
-export WORKON_HOME="$HOME/.virtualenvs"
-source $(pyenv which virtualenvwrapper.sh)
-
 # make volta electric
 export VOLTA_HOME="$HOME/.volta"
 [ -s "$VOLTA_HOME/load.sh" ] && . "$VOLTA_HOME/load.sh"
