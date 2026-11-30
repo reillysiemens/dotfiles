@@ -15,9 +15,12 @@ fi
 gsettings set org.gnome.desktop.input-sources xkb-options "['caps:escape']"
 gsettings set org.gnome.desktop.interface color-scheme prefer-dark
 gsettings set org.gnome.shell favorite-apps "[
-  'org.mozilla.firefox.desktop', 'org.gnome.Ptyxis.desktop', 'org.gnome.Calendar.desktop',
-  'org.gnome.Nautilus.desktop', 'org.gnome.Software.desktop', 'org.gnome.TextEditor.desktop',
-  'org.gnome.Calculator.desktop', 'org.gnome.Settings.desktop'
+  'org.gnome.Ptyxis.desktop',
+  'org.mozilla.firefox.desktop',
+  'com.microsoft.VSCode.desktop',
+  'com.onepassword.OnePassword.desktop',
+  'org.gnome.Nautilus.desktop',
+  'org.gnome.Settings.desktop'
 ]"
 
 media_keys=org.gnome.settings-daemon.plugins.media-keys
