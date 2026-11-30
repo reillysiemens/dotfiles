@@ -57,9 +57,6 @@ export GOROOT="$HOME/.local/go"
 export GOPATH="$HOME/Projects/go"
 export PATH="$PATH:$GOROOT/bin:$GOPATH/bin"
 
-# make Rust rusty
-source "$HOME/.cargo/env"
-
 # use a Python startup file
 export PYTHONSTARTUP="${HOME}/.pythonrc"
 
