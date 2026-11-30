@@ -12,7 +12,6 @@ run = "if rpm -q --quiet PackageKit-command-not-found; then sudo dnf remove Pack
 "dnf:htop" = "latest"
 "dnf:jq" = "latest"
 "dnf:sudo" = "latest"
-"dnf:tmate" = "latest"
 "dnf:tmux" = "latest"
 "dnf:tree" = "latest"
 "dnf:vim-enhanced" = "latest"
