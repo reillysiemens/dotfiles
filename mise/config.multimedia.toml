@@ -16,8 +16,4 @@ run = '"{{ config_root }}/mise/hooks/multimedia.sh"'
 "dnf:gstreamer1-plugins-ugly" = "latest"
 "dnf:libheif-ffmpeg" = "latest"
 
-"dnf:libao-devel" = "latest"
-"dnf:json-c-devel" = "latest"
-"dnf:libcurl-devel" = "latest"
-"dnf:libgcrypt-devel" = "latest"
-"dnf:ffmpeg-devel" = "latest"
+"dnf:pianobar" = "latest"
