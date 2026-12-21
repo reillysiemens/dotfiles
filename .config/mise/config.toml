@@ -1,3 +1,6 @@
+# Earlier releases skip checksum_url, so http: downloads would go unverified.
+min_version = "2026.11.11"
+
 [tools]
 fzf = "latest"
 node = "26"
@@ -46,6 +49,15 @@ cargo-binstall = "latest"
 "cargo:viu" = "latest"
 "cargo:websocat" = "latest"
 "cargo:xh" = "latest"
+
+[tools."http:tangled"]
+version = "latest"
+version_list_url = "https://tangled.org/tangled.org/core/tags"
+version_regex = 'cli-v(\d+\.\d+\.\d+)'
+# Without this, mise treats the page's last match as the newest.
+version_order = "semver"
+url = "https://tangled.org/tangled.org/core/tags/cli-v{{ version }}/download/tangled-v{{ version }}-x86_64-linux.tar.gz"
+checksum_url = "https://tangled.org/tangled.org/core/tags/cli-v{{ version }}/download/tangled-v{{ version }}-x86_64-linux.tar.gz.sha256"
 
 [settings]
 idiomatic_version_file_enable_tools = ["rust"]
