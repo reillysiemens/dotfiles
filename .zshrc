@@ -39,12 +39,22 @@ export PATH="/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin:/bin:/sbin:$HOME/
 # set preferred EDITOR to vim
 export EDITOR='vim'
 
+# use less with mouse support
+export LESS='-RF --mouse'
+
 # use bat to color man pages (https://git.io/JTnWJ)
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export MANROFFOPT="-c"
 
 # use gruvbox as the bat theme
 export BAT_THEME='gruvbox-dark'
+# use less with mouse support as the bat pager
+export BAT_PAGER='less -RF --mouse'
+
+# use gruvbox as the mdcat theme
+export MDCAT_THEME='gruvbox-dark'
+# use less with mouse support as the mdcat pager
+export MDCAT_PAGER='less -RF --mouse'
 
 # }}}
 # Language-Specific Configuration {{{
