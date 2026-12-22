@@ -69,6 +69,9 @@ export VOLTA_HOME="$HOME/.volta"
 
 export PATH="$VOLTA_HOME/bin:$PATH"
 
+# use opencode
+export PATH="$HOME/.opencode/bin:$PATH"
+
 # keep dotnet in line
 export DOTNET_CLI_TELEMETRY_OPTOUT=1
 
