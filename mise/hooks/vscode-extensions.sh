@@ -8,6 +8,7 @@ set -eu
 # Telemetry stays on until the dotfiles step deploys settings.json.
 code --disable-telemetry \
   --install-extension esbenp.prettier-vscode \
+  --install-extension gleam.gleam \
   --install-extension jdinhlife.gruvbox \
   --install-extension ms-python.python \
   --install-extension rust-lang.rust-analyzer \
